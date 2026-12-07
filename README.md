@@ -50,7 +50,7 @@ Registre entradas e saídas, separe o dinheiro do negócio (PJ) do pessoal (PF),
 
 | Repositório | O que é | Stack |
 |---|---|---|
-| [ alerta-mei-mobile](https://github.com/brunorehling/alerta-mei-mobile) | App Android/iOS com modo offline | React Native · Expo · SQLite |
+| [ alerta-mei-mobile](https://github.com/brunorehling/alerta-mei-mobile) | App Android com modo offline | React Native · Expo · SQLite |
 | [ AlertaMei-frontend](https://github.com/brunorehling/AlertaMei-frontend) | Painel web com gráficos, DRE e PDF | React · Vite · Tailwind |
 | [ alerta-mei-backend](https://github.com/brunorehling/alerta-mei-backend) | API REST com autenticação e assinaturas | Express · Prisma · Stripe |
 
